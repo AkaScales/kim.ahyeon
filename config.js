@@ -8,21 +8,21 @@ const CONFIG = {
   status: "Available now",            // Put "" to hide
   aiLabel: "",                        // If the model is AI-generated, write "AI-generated model"
 
-  profilePicture: "images/profile.svg", // Round profile picture
-  coverPhoto: "images/cover.svg",       // Big top photo
-  backgroundPhoto: "images/background.svg", // Blurred photo behind the page
-  backgroundBlur: 95,                       // 0 = sharp, higher = blurrier
+  profilePicture: "https://i.postimg.cc/KcHBp1Jt/Reference-image-Red-light.jpg", // Round profile picture
+  coverPhoto: "https://i.postimg.cc/3NNMPk19/yess.png",       // Big top photo
+  backgroundPhoto: "https://i.postimg.cc/bYB4ZNL0/Kim-yes.png", // Blurred photo behind the page
+  backgroundBlur: 80,                       // 0 = sharp, higher = blurrier
   gallery: [],                          // Optional, e.g. ["images/1.jpg", "images/2.jpg"]
 
   // Logos: paste an image link, or a file like "images/telegram-logo.png"
   telegramLogo: "images/telegram-logo.png",
   fanvueLogo: "images/fanvue-logo.png",
 
-  telegramText: "Chat with me on Telegram",
-  telegramLink: "https://t.me/YOUR_USERNAME",
+  telegramText: "Telegram Group",
+  telegramLink: "https://t.me/+-lGLOVfZ0940OGJk",
 
-  fanvueText: "Exclusive content on Fanvue",
-  fanvueLink: "https://www.fanvue.com/YOUR_USERNAME",
+  fanvueText: "Mmommy Milking ;)",
+  fanvueLink: "https://www.fanvue.com/kimahyeon",
 
   // Age question shown before Fanvue
   ageQuestion: "Are you 18 years old or older?",
